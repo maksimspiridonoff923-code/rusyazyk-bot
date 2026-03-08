@@ -1,0 +1,10 @@
+rusdb.db
+cache.db
+stats.json
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+.idea/
+.vscode/
